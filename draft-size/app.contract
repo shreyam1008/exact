@@ -1,0 +1,16 @@
+component App:
+  state draft = "" persist
+  state scratch = "" persist
+  state other = false
+  action switchNote:
+    other = !other
+  action edit(value: string):
+    if other:
+      scratch = value
+    else:
+      draft = value
+  view:
+    column:
+      button (other ? "Draft" : "Scratch") press=switchNote testId="switch"
+      textarea value=(other ? scratch : draft) input=edit aria-label="Note" testId="editor" height=120
+      text `${draft.length} / ${scratch.length}` testId="count"
