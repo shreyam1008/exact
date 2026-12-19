@@ -1,0 +1,21 @@
+component Library:
+  view:
+    box position="relative" width=336 height=392 background-color="#ffffff":
+      text "Reading list" position="absolute" left=16 top=16 font-size=20 color="#152d46"
+      scroll id="books" testId="books" position="absolute" left=12 top=62 width=312 height=288 background-color="#e3edf6":
+        text "01  The river" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#d3e6f5"
+        text "02  North" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#ecf4fb"
+        text "03  City lights" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#d3e6f5"
+        text "04  Islands" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#ecf4fb"
+        text "05  Low tide" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#d3e6f5"
+        text "06  At sea" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#ecf4fb"
+        text "07  The atlas" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#d3e6f5"
+        text "08  Dunes" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#ecf4fb"
+        text "09  Home" height=64 padding=12 flex-shrink=0 color="#152d46" background-color="#d3e6f5"
+      scroll id="shelves" testId="shelves" position="absolute" left=158 top=100 width=166 height=192 background-color="#27514a":
+        text "All shelves" height=48 padding=10 flex-shrink=0 color="#ffffff" background-color="#163d35"
+        text "Fiction" height=48 padding=10 flex-shrink=0 color="#ffffff" background-color="#326056"
+        text "History" height=48 padding=10 flex-shrink=0 color="#ffffff" background-color="#27514a"
+        text "Poetry" height=48 padding=10 flex-shrink=0 color="#ffffff" background-color="#326056"
+        text "Travel" height=48 padding=10 flex-shrink=0 color="#ffffff" background-color="#27514a"
+        text "Essays" height=48 padding=10 flex-shrink=0 color="#ffffff" background-color="#163d35"
