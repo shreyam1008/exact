@@ -1,0 +1,13 @@
+component Survey:
+  state saved = false
+  action save:
+    saved = true
+  view:
+    column height="100%" box-sizing="border-box" background-color="light-dark(#ffffff, #101828)" color="light-dark(#172548, #f4f8fb)" padding=20 gap=12:
+      text "North bank survey" font-size=24 font-weight=700
+      scroll testId="port" width=320 height=240 box-sizing="border-box" border-style="solid" border-width=12 border-color="light-dark(#203553, #8294aa)":
+        for station in [1, 2, 3, 4, 5, 6, 7, 8] key=station:
+          column height=72 box-sizing="border-box" flex-shrink=0 padding=12 justify-content="center" background-color=(station % 2 == 0 ? "light-dark(#e4ecf4, #203553)" : "light-dark(#f4f8fb, #172548)"):
+            text `Station ${station}:  ${44 + station} cm` font-size=17
+        button "Save readings" testId="save" press=save appearance="none" width="100%" height=40 flex-shrink=0 color="light-dark(#ffffff, #061e18)" background-color="light-dark(#087361, #6ce0bf)" font-size=17 text-align="center"
+      text (saved ? "Readings saved" : "Scroll to save all 8 readings") testId="status" font-size=16
