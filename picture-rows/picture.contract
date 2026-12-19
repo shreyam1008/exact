@@ -1,0 +1,8 @@
+component Survey:
+  state log = ""
+  view:
+    column:
+      column overflow="hidden" width=768 height=384 border-radius=72:
+        image "assets/map.png" width=768 height=384 aria-label="North bank"
+      image "assets/walk.png" width=384 height=192 aria-label="Transect"
+      input(testId="log", aria-label="Survey log", bind=log, width="48rem", height=42)
