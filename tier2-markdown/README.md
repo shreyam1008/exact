@@ -67,8 +67,48 @@ Build the original three labels with `exact --static-web build "$app" --out "$ou
 
 ![Chrome, Firefox and WebKit display the two Markdown labels without the punctuation.](web.png)
 
+## Desktop controls
+
+At [1df4615c07](https://github.com/expo/exact/commit/1df4615c07746ab2bfdbee7ed59280eb332a5fd4), the Android failure still reproduced. Linux GTK and both CPU renderers showed the clean words with `anywhere` present. Each matched its own output with the wrapping rule removed and with the words supplied as plain text. Removing only `markup` exposed the markers as expected. The desktop heading and emphasis looked like ordinary text.
+
+![Top row: Linux GTK, Linux CPU and Windows CPU preview all show the words. Bottom row: all three show the literal markers when markup is removed.](desktop.png)
+
+These are 393 × 754 frames on Ubuntu 26.04.1. The panel shows the first 175 rows of each. GTK 4.22.4 ran on a headless Wayland display. The Windows preview exercised Exact’s CPU renderer at 96 dpi on Linux. It does not establish native Windows behavior. [Hashes of full RGB frames](desktop.json) matched across two runs per input and renderer.
+
+<details>
+<summary>Replay the desktop controls</summary>
+
+Use `exact build linux` in the sample directory, then launch the printed app path on a 393 × 754 Wayland display. To reproduce the two CPU frames, run from the SDK root with `app` set to the directory containing `app.contract` and [desktop.rs](desktop.rs):
+
+```sh
+sdk=$PWD
+work=$(mktemp -d)
+cp "$app/desktop.rs" "$work/main.rs"
+cat > "$work/Cargo.toml" <<TOML
+[workspace]
+[package]
+name = "preview"
+version = "0.1.0"
+edition = "2024"
+[[bin]]
+name = "preview"
+path = "main.rs"
+[dependencies]
+exact-linux = { path = "$sdk/host/linux" }
+exact-plan = { path = "$sdk/plan" }
+exact-windows = { path = "$sdk/host/windows" }
+TOML
+contract build "$app/app.contract" --target linux -o "$work/linux.plan"
+contract build "$app/app.contract" --target windows -o "$work/windows.plan"
+(cd "$work" && cargo run)
+```
+
+The output files are `linux.ppm` and `windows.ppm` under `$work`. Repeat with the wrapping rule removed, with both `markup` properties removed, and with both the properties and the Markdown markers removed.
+
+</details>
+
 ## Capture conditions
 
 Android 15 (API 35, AE3A.240806.019), x86_64 emulator, 1080 × 2340 at 440 dpi, font scale 1.0. Rust 1.100.1, Android NDK 27.1.12297006. The emulator builds used the same `host-dev` flow retargeted locally to x86_64. Each signed APK passed alignment and signature verification and contained the same `assets/app.plan` as a standalone Android compilation of that input. The standard ARM64 sample was built and verified separately. No physical device run.
 
-The Android panels use equal crops from `adb exec-out screencap -p`, resized together. The browser panels show the first 214 CSS pixels of each page at 393 × 754. Headers are outside the crops. [Measurements and text from UI Automator](observations.json) cover three cold starts per case and build. Each pixel comparison uses the full width of the app from y = 105 through 1499, before resizing.
+The Android panels use equal crops from `adb exec-out screencap -p`, resized together. The browser panels show the first 214 CSS pixels of each page at 393 × 754. Headers are outside the crops. [Measurements and text from UI Automator](observations.json) cover three cold starts per Android case and build. Each Android pixel comparison uses the full width of the app from y = 105 through 1499, before resizing.

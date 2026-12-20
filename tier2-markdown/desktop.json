@@ -1,0 +1,25 @@
+{
+  "base": "1df4615c07746ab2bfdbee7ed59280eb332a5fd4",
+  "host": "Ubuntu 26.04.1 x86_64. GTK 4.22.4 on Wayland; Linux CPU and Windows CPU preview (96 dpi) on Linux.",
+  "method": "SHA-256 of 393 x 754 RGB frames, row-major, no headers. Each of two runs gave the same frame. Input names match observations.json.",
+  "frames": {
+    "Linux GTK 4": {
+      "simple": "7cc4b392c1a747eaec1bc0d5f2b8f3ec42f40d348863aa1c1687f19d103051bf",
+      "other": "7cc4b392c1a747eaec1bc0d5f2b8f3ec42f40d348863aa1c1687f19d103051bf",
+      "plain": "687eb55e1c6dcccfcf76e3cd89281f84078bb73f0ca41824418cc6b927538553",
+      "displayed": "7cc4b392c1a747eaec1bc0d5f2b8f3ec42f40d348863aa1c1687f19d103051bf"
+    },
+    "Linux CPU": {
+      "simple": "53f43288cccfea4bb74a98d847398cd9c0439505c7e7f87d8feec425b40e860b",
+      "other": "53f43288cccfea4bb74a98d847398cd9c0439505c7e7f87d8feec425b40e860b",
+      "plain": "8eee45148d877bb3a5815a15770e2ebfac39e70751436ab195d66d4655d66018",
+      "displayed": "53f43288cccfea4bb74a98d847398cd9c0439505c7e7f87d8feec425b40e860b"
+    },
+    "Windows CPU on Linux": {
+      "simple": "53f43288cccfea4bb74a98d847398cd9c0439505c7e7f87d8feec425b40e860b",
+      "other": "53f43288cccfea4bb74a98d847398cd9c0439505c7e7f87d8feec425b40e860b",
+      "plain": "8eee45148d877bb3a5815a15770e2ebfac39e70751436ab195d66d4655d66018",
+      "displayed": "53f43288cccfea4bb74a98d847398cd9c0439505c7e7f87d8feec425b40e860b"
+    }
+  }
+}
