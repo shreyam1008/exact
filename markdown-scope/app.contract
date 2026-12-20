@@ -1,0 +1,14 @@
+component App:
+  state note = ""
+  state formats = ""
+  state edits = 0
+  action edit(value: string):
+    note = value
+    edits = edits + 1
+  action inspect(e: MarkdownSelection):
+    formats = e.formats
+  view:
+    column height="100%":
+      text `Format: ${formats}` testId="format"
+      textarea id="log" value=note input=edit markup="markdown" select=inspect aria-label="Field log" testId="editor" flex=1 spellcheck=false
+      text `${edits}: ${note.length}` testId="status"
