@@ -1,0 +1,524 @@
+{
+  "base": "1435f61e5f4dda33ec0783716fcff6a9ab8d5381",
+  "patch": "a819d6679dbb1fca336c3d7c0935c9ea5c413761",
+  "web": [
+    {
+      "browser": "chromium",
+      "version": "159.0.8154.112",
+      "lines": [
+        "Observation",
+        "Water level",
+        "North bank"
+      ]
+    },
+    {
+      "browser": "firefox",
+      "version": "159.0",
+      "lines": [
+        "Observation",
+        "Water level",
+        "North bank"
+      ]
+    },
+    {
+      "browser": "webkit",
+      "version": "27.2",
+      "lines": [
+        "Observation",
+        "Water level",
+        "North bank"
+      ]
+    }
+  ],
+  "device": "Android 15 API 35 AE3A.240806.019 x86_64 emulator, 1080 x 2340, 440 dpi, font scale 1.0",
+  "build": "Rust 1.100.1, NDK 27.1.12297006, --core --profile host-dev",
+  "input": "app.contract unless specified. The two builds contain byte-identical app.plan for each case.",
+  "captures": "Each entry represents three cold starts. UI Automator rows, bounds and crop bytes matched across all three. The hashes below are SHA-256 of RGB pixels in [0,105,1080,1500), without the status bar or navigation buttons.",
+  "cases": {
+    "other": {
+      "description": "Unmodified sample",
+      "plan_sha256": "d53cdf461acea80296c2dbac4f1ce8234a2a60ea52f63d62bdd589300f8d4e86",
+      "before": {
+        "apk_bytes": 11678161,
+        "libexact_android_so_bytes": 8803040,
+        "libexact_android_so_sha256": "5238e153f078bb9293401360d202581c021a2abf05064269da7efd449cfa62f4",
+        "start": {
+          "crop_sha256": "fe6a65b4a6b1ded626523ff1d6c6b8cc71caef3a839f56fb7ed31f6ea46fa39f",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,419][1014,483]"
+            }
+          ]
+        }
+      },
+      "after": {
+        "apk_bytes": 11686353,
+        "libexact_android_so_bytes": 8811376,
+        "libexact_android_so_sha256": "3de8519d0dc8a77b3de08fb7c78bbed5fc10a221aa19944097b7c140e77763c3",
+        "start": {
+          "crop_sha256": "15320c1a47bdcfa67a44a68b9156950df23bc1d4e13f027df7bc28341943ecc4",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,419][1014,522]"
+            }
+          ]
+        }
+      }
+    },
+    "simple": {
+      "description": "Remove overflow-wrap from Observation",
+      "plan_sha256": "26bf9c88e706e83ef61e43d71fecefd2b51da4f09321b75b1412ab63cc8b201c",
+      "before": {
+        "apk_bytes": 10740177,
+        "libexact_android_so_bytes": 7881816,
+        "libexact_android_so_sha256": "73887a8416fc72e10aa20d8fc0d8a05cacb4e87c605a3a228f3a0ecdc660a1ad",
+        "start": {
+          "crop_sha256": "d2d0bbcaa43dfb99e38249025d8c9338dd363c4d72dcb5a577e7d49f05bbc720",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,268]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,312][1014,378]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,422][1014,488]"
+            }
+          ]
+        }
+      },
+      "after": {
+        "apk_bytes": 10740177,
+        "libexact_android_so_bytes": 7881880,
+        "libexact_android_so_sha256": "0b448d971be834904d01c1bc02d6ffed70a7fd5a0bec2bc119a904e8458f7012",
+        "start": {
+          "crop_sha256": "d2d0bbcaa43dfb99e38249025d8c9338dd363c4d72dcb5a577e7d49f05bbc720",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,268]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,312][1014,378]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,422][1014,488]"
+            }
+          ]
+        }
+      }
+    },
+    "same": {
+      "description": "Move overflow-wrap to Water **level**",
+      "plan_sha256": "f2de8e4b0ace3f3da0bb6b9b0ab4a0c42633cf0e7abeef39a34f61b7d8695613",
+      "before": {
+        "apk_bytes": 11678161,
+        "libexact_android_so_bytes": 8803040,
+        "libexact_android_so_sha256": "5238e153f078bb9293401360d202581c021a2abf05064269da7efd449cfa62f4",
+        "start": {
+          "crop_sha256": "fe6a65b4a6b1ded626523ff1d6c6b8cc71caef3a839f56fb7ed31f6ea46fa39f",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,419][1014,483]"
+            }
+          ]
+        }
+      },
+      "after": {
+        "apk_bytes": 11686353,
+        "libexact_android_so_bytes": 8811376,
+        "libexact_android_so_sha256": "3de8519d0dc8a77b3de08fb7c78bbed5fc10a221aa19944097b7c140e77763c3",
+        "start": {
+          "crop_sha256": "15320c1a47bdcfa67a44a68b9156950df23bc1d4e13f027df7bc28341943ecc4",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,419][1014,522]"
+            }
+          ]
+        }
+      }
+    },
+    "balance": {
+      "description": "Replace overflow-wrap on Observation with text-wrap=\"balance\"",
+      "plan_sha256": "2134a33bc355dd8501a7c97224db065f06c4356c0cc366e4f31786b16100397d",
+      "before": {
+        "apk_bytes": 11678161,
+        "libexact_android_so_bytes": 8803040,
+        "libexact_android_so_sha256": "5238e153f078bb9293401360d202581c021a2abf05064269da7efd449cfa62f4",
+        "start": {
+          "crop_sha256": "fe6a65b4a6b1ded626523ff1d6c6b8cc71caef3a839f56fb7ed31f6ea46fa39f",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,419][1014,483]"
+            }
+          ]
+        }
+      },
+      "after": {
+        "apk_bytes": 11686353,
+        "libexact_android_so_bytes": 8811376,
+        "libexact_android_so_sha256": "3de8519d0dc8a77b3de08fb7c78bbed5fc10a221aa19944097b7c140e77763c3",
+        "start": {
+          "crop_sha256": "15320c1a47bdcfa67a44a68b9156950df23bc1d4e13f027df7bc28341943ecc4",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,419][1014,522]"
+            }
+          ]
+        }
+      }
+    },
+    "plain": {
+      "description": "Remove both markup properties",
+      "plan_sha256": "6bb545ba50e84ebc7b85cb9224f01681ef0389f5fd462faf032abb9ef2bf8437",
+      "before": {
+        "apk_bytes": 10539473,
+        "libexact_android_so_bytes": 7666016,
+        "libexact_android_so_sha256": "853693716a295a57d8f3646fbee0d41902bf9958a1de4b42dfa12a6ee70c4350",
+        "start": {
+          "crop_sha256": "fe6a65b4a6b1ded626523ff1d6c6b8cc71caef3a839f56fb7ed31f6ea46fa39f",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water **level**",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "# North bank",
+              "bounds": "[66,419][1014,483]"
+            }
+          ]
+        }
+      },
+      "after": {
+        "apk_bytes": 10539473,
+        "libexact_android_so_bytes": 7666064,
+        "libexact_android_so_sha256": "67497110006089ff4ed10b1987f9a13ac24b51424a9de0273182ea87c78d819b",
+        "start": {
+          "crop_sha256": "fe6a65b4a6b1ded626523ff1d6c6b8cc71caef3a839f56fb7ed31f6ea46fa39f",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water **level**",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "# North bank",
+              "bounds": "[66,419][1014,483]"
+            }
+          ]
+        }
+      }
+    },
+    "displayed": {
+      "description": "Remove both markup properties and the Markdown punctuation",
+      "plan_sha256": "ef104ffc755dc0044170f342e4ef519f688df15ceee37e2ea37762e23baf9509",
+      "before": {
+        "apk_bytes": 10539473,
+        "libexact_android_so_bytes": 7666016,
+        "libexact_android_so_sha256": "853693716a295a57d8f3646fbee0d41902bf9958a1de4b42dfa12a6ee70c4350",
+        "start": {
+          "crop_sha256": "d1c87d14affb4c826cf1f91836fb324e88cc5173d7404680711ac7d513685ba1",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,419][1014,483]"
+            }
+          ]
+        }
+      },
+      "after": {
+        "apk_bytes": 10539473,
+        "libexact_android_so_bytes": 7666064,
+        "libexact_android_so_sha256": "67497110006089ff4ed10b1987f9a13ac24b51424a9de0273182ea87c78d819b",
+        "start": {
+          "crop_sha256": "d1c87d14affb4c826cf1f91836fb324e88cc5173d7404680711ac7d513685ba1",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "Water level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "North bank",
+              "bounds": "[66,419][1014,483]"
+            }
+          ]
+        }
+      }
+    },
+    "change": {
+      "description": "Use change.contract as app.contract; press Change twice",
+      "plan_sha256": "e635b09f6e09b0ed16d9b4e9113e9906856b43d831202bb3f0916e9818cbc6e2",
+      "before": {
+        "apk_bytes": 11755985,
+        "libexact_android_so_bytes": 8865872,
+        "libexact_android_so_sha256": "010bf837603f2dbd3c134a61baf901280830022710a2ca732cfff616e5015101",
+        "start": {
+          "crop_sha256": "fbaed63280a9976bb5454c014844de0a1f6800022e1ea6136b82bb5faf1fea6c",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "North bank\n\nWater level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "Plain: **level**",
+              "bounds": "[66,419][1014,483]"
+            },
+            {
+              "text": "Read field notes",
+              "bounds": "[66,527][1014,656]"
+            },
+            {
+              "text": "CAFÉ AT DAWN",
+              "bounds": "[66,700][1014,765]"
+            },
+            {
+              "text": "Change",
+              "bounds": "[66,809][1014,902]"
+            }
+          ]
+        },
+        "next": {
+          "crop_sha256": "be05e05d52d13093109a7dcd314b535319054ef85135085c0e08322b99616082",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "South bank\n\nDepth: 2 m",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "Plain: **level**",
+              "bounds": "[66,419][1014,483]"
+            },
+            {
+              "text": "Read field notes",
+              "bounds": "[66,527][1014,656]"
+            },
+            {
+              "text": "CAFÉ AT DAWN",
+              "bounds": "[66,700][1014,765]"
+            },
+            {
+              "text": "Change",
+              "bounds": "[66,809][1014,902]"
+            }
+          ]
+        },
+        "back": {
+          "crop_sha256": "fbaed63280a9976bb5454c014844de0a1f6800022e1ea6136b82bb5faf1fea6c",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "North bank\n\nWater level",
+              "bounds": "[66,310][1014,375]"
+            },
+            {
+              "text": "Plain: **level**",
+              "bounds": "[66,419][1014,483]"
+            },
+            {
+              "text": "Read field notes",
+              "bounds": "[66,527][1014,656]"
+            },
+            {
+              "text": "CAFÉ AT DAWN",
+              "bounds": "[66,700][1014,765]"
+            },
+            {
+              "text": "Change",
+              "bounds": "[66,809][1014,902]"
+            }
+          ]
+        }
+      },
+      "after": {
+        "apk_bytes": 11764177,
+        "libexact_android_so_bytes": 8874192,
+        "libexact_android_so_sha256": "cafadc57d8ba30e12273eab1909b52f29d14bbf97eb8b9c6262d7953dc7451d9",
+        "start": {
+          "crop_sha256": "a2bdb937cf92790ac1aa270ac4491cc48babdb9c4169a72925b0878113ae8a86",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "North bank\n\nWater level",
+              "bounds": "[66,310][1014,542]"
+            },
+            {
+              "text": "Plain: **level**",
+              "bounds": "[66,586][1014,651]"
+            },
+            {
+              "text": "Read field notes",
+              "bounds": "[66,695][1014,759]"
+            },
+            {
+              "text": "CAFÉ AT DAWN",
+              "bounds": "[66,803][1014,868]"
+            },
+            {
+              "text": "Change",
+              "bounds": "[66,912][1014,1005]"
+            }
+          ]
+        },
+        "next": {
+          "crop_sha256": "8363627157fa5a4afba52eef0e025a0fbdeffa55e199cdeab3db81e2f2c976f9",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "South bank\n\nDepth: 2 m",
+              "bounds": "[66,310][1014,530]"
+            },
+            {
+              "text": "Plain: **level**",
+              "bounds": "[66,574][1014,638]"
+            },
+            {
+              "text": "Read field notes",
+              "bounds": "[66,682][1014,747]"
+            },
+            {
+              "text": "CAFÉ AT DAWN",
+              "bounds": "[66,791][1014,855]"
+            },
+            {
+              "text": "Change",
+              "bounds": "[66,899][1014,992]"
+            }
+          ]
+        },
+        "back": {
+          "crop_sha256": "a2bdb937cf92790ac1aa270ac4491cc48babdb9c4169a72925b0878113ae8a86",
+          "labels": [
+            {
+              "text": "Observation",
+              "bounds": "[66,202][1014,266]"
+            },
+            {
+              "text": "North bank\n\nWater level",
+              "bounds": "[66,310][1014,542]"
+            },
+            {
+              "text": "Plain: **level**",
+              "bounds": "[66,586][1014,651]"
+            },
+            {
+              "text": "Read field notes",
+              "bounds": "[66,695][1014,759]"
+            },
+            {
+              "text": "CAFÉ AT DAWN",
+              "bounds": "[66,803][1014,868]"
+            },
+            {
+              "text": "Change",
+              "bounds": "[66,912][1014,1005]"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "comparison": {
+    "coordinates": "Relative to the captured RGB crop. All coordinates exclude the upper endpoint.",
+    "after_water_level_equals_plain_words_in_0_183_1080_289": true,
+    "nonwhite_ink_height_px_in_0_289_1080_432": {
+      "before_heading": 43,
+      "after_heading": 67,
+      "plain_words": 43
+    }
+  }
+}

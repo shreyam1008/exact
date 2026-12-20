@@ -1,0 +1,12 @@
+component Sample:
+  state next = false
+  action change:
+    next = !next
+  view:
+    column padding=24 gap=16:
+      text "Observation" font-size=20 overflow-wrap="anywhere"
+      text (next ? "## South bank\nDepth: `2 m`" : "# North bank\nWater **level**") markup="markdown" font-size=20
+      text "Plain: **level**" font-size=20
+      text "Read [field notes](https://example.org/notes)" markup="markdown" font-size=20
+      text "**Café** at dawn" markup="markdown" font-size=20 text-transform="uppercase"
+      button "Change" press=change

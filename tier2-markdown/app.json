@@ -1,0 +1,5 @@
+{
+  "app": { "id": "dev.exact.reading", "name": "Reader sample" },
+  "name": "Reader sample",
+  "host": { "android": {} }
+}
