@@ -1,0 +1,275 @@
+{
+  "emoji": {
+    "before": {
+      "dex": 2990600,
+      "apk": 11166161
+    },
+    "after": {
+      "dex": 2991148,
+      "apk": 11166161
+    },
+    "changed_entries": [
+      "classes.dex"
+    ],
+    "states": {
+      "start": {
+        "body_hash": [
+          "e152c62e30d7",
+          "fc43df6a40ad"
+        ],
+        "changed_bounds": [
+          59,
+          159,
+          433,
+          1173
+        ],
+        "color_matches": [
+          4,
+          14
+        ]
+      },
+      "switch": {
+        "body_hash": [
+          "ca4a235aa81e",
+          "a6dd3cedd010"
+        ],
+        "changed_bounds": [
+          59,
+          159,
+          433,
+          1173
+        ],
+        "color_matches": [
+          4,
+          14
+        ]
+      },
+      "back": {
+        "body_hash": [
+          "e152c62e30d7",
+          "fc43df6a40ad"
+        ],
+        "changed_bounds": [
+          59,
+          159,
+          433,
+          1173
+        ],
+        "color_matches": [
+          4,
+          14
+        ]
+      }
+    }
+  },
+  "mixed": {
+    "before": {
+      "dex": 2989156,
+      "apk": 11039185
+    },
+    "after": {
+      "dex": 2989700,
+      "apk": 11039185
+    },
+    "changed_entries": [
+      "classes.dex"
+    ],
+    "states": {
+      "start": {
+        "body_hash": [
+          "5774ec68fb28",
+          "5b92ac4ffecd"
+        ],
+        "changed_bounds": [
+          102,
+          147,
+          518,
+          1214
+        ]
+      },
+      "switch": {
+        "body_hash": [
+          "fa147e46e803",
+          "4e0600f22030"
+        ],
+        "changed_bounds": [
+          102,
+          147,
+          518,
+          1214
+        ]
+      },
+      "back": {
+        "body_hash": [
+          "5774ec68fb28",
+          "5b92ac4ffecd"
+        ],
+        "changed_bounds": [
+          102,
+          147,
+          518,
+          1214
+        ]
+      }
+    }
+  },
+  "control": {
+    "before": {
+      "dex": 2966428,
+      "apk": 10232273
+    },
+    "after": {
+      "dex": 2966428,
+      "apk": 10232273
+    },
+    "changed_entries": [],
+    "states": {
+      "start": {
+        "body_hash": [
+          "8c2ed0b98cce",
+          "8c2ed0b98cce"
+        ],
+        "changed_bounds": null
+      },
+      "switch": {
+        "body_hash": [
+          "5d577e6aa88c",
+          "5d577e6aa88c"
+        ],
+        "changed_bounds": null
+      },
+      "back": {
+        "body_hash": [
+          "8c2ed0b98cce",
+          "8c2ed0b98cce"
+        ],
+        "changed_bounds": null
+      }
+    }
+  },
+  "ordinary-mixed": {
+    "before": {
+      "dex": 2964984,
+      "apk": 10076625
+    },
+    "after": {
+      "dex": 2964984,
+      "apk": 10076625
+    },
+    "changed_entries": [],
+    "states": {
+      "start": {
+        "body_hash": [
+          "df4c55b64677",
+          "df4c55b64677"
+        ],
+        "changed_bounds": null
+      },
+      "switch": {
+        "body_hash": [
+          "35aaa92aa689",
+          "35aaa92aa689"
+        ],
+        "changed_bounds": null
+      },
+      "back": {
+        "body_hash": [
+          "df4c55b64677",
+          "df4c55b64677"
+        ],
+        "changed_bounds": null
+      }
+    }
+  },
+  "reader": {
+    "before": {
+      "dex": 3017436,
+      "apk": 12456401
+    },
+    "after": {
+      "dex": 3017984,
+      "apk": 12456401
+    },
+    "changed_entries": [
+      "classes.dex"
+    ],
+    "states": {
+      "start": {
+        "body_hash": [
+          "5154f4d1baa9",
+          "bb657a498686"
+        ],
+        "changed_bounds": [
+          196,
+          528,
+          1048,
+          581
+        ]
+      },
+      "end": {
+        "body_hash": [
+          "e3b72cb36bf3",
+          "e3b72cb36bf3"
+        ],
+        "changed_bounds": null
+      },
+      "last": {
+        "body_hash": [
+          "e3b72cb36bf3",
+          "e3b72cb36bf3"
+        ],
+        "changed_bounds": null
+      }
+    }
+  },
+  "survey": {
+    "before": {
+      "dex": 3017436,
+      "apk": 12456401
+    },
+    "after": {
+      "dex": 3017984,
+      "apk": 12456401
+    },
+    "changed_entries": [
+      "classes.dex"
+    ],
+    "states": {
+      "start": {
+        "body_hash": [
+          "e61715222c6b",
+          "e61715222c6b"
+        ],
+        "changed_bounds": null
+      },
+      "end": {
+        "body_hash": [
+          "a78e40853380",
+          "a78e40853380"
+        ],
+        "changed_bounds": null
+      },
+      "last": {
+        "body_hash": [
+          "a78e40853380",
+          "a78e40853380"
+        ],
+        "changed_bounds": null
+      }
+    }
+  },
+  "emoji-arm": {
+    "before": {
+      "dex": 2990600,
+      "apk": 10113492
+    },
+    "after": {
+      "dex": 2991148,
+      "apk": 10113492
+    },
+    "changed_entries": [
+      "classes.dex"
+    ],
+    "states": {}
+  }
+}

@@ -1,0 +1,18 @@
+component Survey:
+  state next = false
+  action change:
+    next = !next
+  view:
+    column padding=20 gap=12:
+      text "River survey" overflow-wrap="anywhere" font-size=20
+      text (next ? "Route 📍 west" : "Route 📍 east") font-size=26
+      text "Seeds 🌱 ready" font-size=26
+      text "Water 🌊 clear" font-size=26
+      text "Field 📷 photos" font-size=26
+      text "🌱 North bank" font-size=26
+      text "South bank 🌱" font-size=26
+      text "Café 🌱 **Café** 🌱" markup="markdown" font-size=26
+      text "A🌱B🌊C📍D" font-size=26
+      text "Arrived 🚀🎨📱" font-size=26
+      text "Café au lait" font-size=26
+      button "Switch bank" press=change

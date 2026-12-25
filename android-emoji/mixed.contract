@@ -1,0 +1,22 @@
+component Survey:
+  state next = false
+  action change:
+    next = !next
+  view:
+    column padding=20 gap=8:
+      text "Field log" overflow-wrap="anywhere" font-size=20
+      text (next ? "Route 👩‍🔬 west" : "Route 👩‍🔬 east") font-size=24
+      text "A👩🏽‍🚀B 🇯🇵 C" font-size=24
+      text "Camp 🏕️ open" font-size=24
+      text "Family 👨‍👩‍👧‍👦 here" font-size=24
+      text "OK 👍🏿 now" font-size=24
+      text "Café 🌱 ready" font-size=24
+      text "川 🌊 岸" font-size=24
+      text "מים 🌊 מים" font-size=24
+      text "ماء 🌊 نقي" font-size=24
+      text "नदी 🌊 पानी" font-size=24
+      text "office 📍 east" font-size=24
+      text "👩‍🔬 🏳️‍🌈 👍🏿 👨‍👩‍👧‍👦" font-size=24
+      text "Café · 川 · מים" font-size=24
+      text "office · ffi · fi" font-size=24
+      button "Switch bank" press=change
