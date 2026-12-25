@@ -1,0 +1,989 @@
+{
+  "weights": {
+    "dex": [
+      2987944,
+      2988288
+    ],
+    "apk": [
+      11338193,
+      11338193
+    ],
+    "entriesChanged": [
+      "classes.dex"
+    ],
+    "start": {
+      "cropDigest": [
+        "6e05f0f13cea",
+        "72b42a7042c7"
+      ],
+      "differentPixels": 25223,
+      "ink": [
+        {
+          "label": "River survey",
+          "bounds": "[55,191][1025,243]",
+          "pixels": [
+            2746,
+            2746
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,270][1025,360]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,388][1025,478]",
+          "pixels": [
+            7481,
+            10409
+          ],
+          "differentPixels": 5056
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,506][1025,596]",
+          "pixels": [
+            7481,
+            10409
+          ],
+          "differentPixels": 5056
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,623][1025,714]",
+          "pixels": [
+            7481,
+            9091
+          ],
+          "differentPixels": 2704
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,741][1025,831]",
+          "pixels": [
+            7481,
+            7332
+          ],
+          "differentPixels": 5127
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,859][1025,949]",
+          "pixels": [
+            7481,
+            7332
+          ],
+          "differentPixels": 5127
+        },
+        {
+          "label": "Café au lait",
+          "bounds": "[55,976][1025,1067]",
+          "pixels": [
+            7325,
+            8453
+          ],
+          "differentPixels": 2153
+        }
+      ]
+    },
+    "next": {
+      "cropDigest": [
+        "3f6adda17d8a",
+        "384a1df8de9d"
+      ],
+      "differentPixels": 25345,
+      "ink": [
+        {
+          "label": "River survey",
+          "bounds": "[55,191][1025,243]",
+          "pixels": [
+            2746,
+            2746
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,270][1025,360]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,388][1025,478]",
+          "pixels": [
+            7481,
+            10409
+          ],
+          "differentPixels": 5056
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,506][1025,596]",
+          "pixels": [
+            7481,
+            10409
+          ],
+          "differentPixels": 5056
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,623][1025,714]",
+          "pixels": [
+            7481,
+            8799
+          ],
+          "differentPixels": 2352
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,741][1025,831]",
+          "pixels": [
+            7481,
+            7332
+          ],
+          "differentPixels": 5127
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,859][1025,949]",
+          "pixels": [
+            7481,
+            7332
+          ],
+          "differentPixels": 5127
+        },
+        {
+          "label": "Café au lait",
+          "bounds": "[55,976][1025,1067]",
+          "pixels": [
+            7325,
+            8827
+          ],
+          "differentPixels": 2627
+        }
+      ]
+    },
+    "back": {
+      "cropDigest": [
+        "6e05f0f13cea",
+        "72b42a7042c7"
+      ],
+      "differentPixels": 25223,
+      "ink": [
+        {
+          "label": "River survey",
+          "bounds": "[55,191][1025,243]",
+          "pixels": [
+            2746,
+            2746
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,270][1025,360]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,388][1025,478]",
+          "pixels": [
+            7481,
+            10409
+          ],
+          "differentPixels": 5056
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,506][1025,596]",
+          "pixels": [
+            7481,
+            10409
+          ],
+          "differentPixels": 5056
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,623][1025,714]",
+          "pixels": [
+            7481,
+            9091
+          ],
+          "differentPixels": 2704
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,741][1025,831]",
+          "pixels": [
+            7481,
+            7332
+          ],
+          "differentPixels": 5127
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,859][1025,949]",
+          "pixels": [
+            7481,
+            7332
+          ],
+          "differentPixels": 5127
+        },
+        {
+          "label": "Café au lait",
+          "bounds": "[55,976][1025,1067]",
+          "pixels": [
+            7325,
+            8453
+          ],
+          "differentPixels": 2153
+        }
+      ]
+    }
+  },
+  "static": {
+    "dex": [
+      2987944,
+      2988288
+    ],
+    "apk": [
+      11297233,
+      11297233
+    ],
+    "entriesChanged": [
+      "classes.dex"
+    ],
+    "start": {
+      "cropDigest": [
+        "830e64091973",
+        "e2462334c1d4"
+      ],
+      "differentPixels": 25845,
+      "ink": [
+        {
+          "label": "River survey",
+          "bounds": "[55,191][1025,243]",
+          "pixels": [
+            2746,
+            2746
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,281][1025,371]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,410][1025,500]",
+          "pixels": [
+            7481,
+            10409
+          ],
+          "differentPixels": 5056
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,539][1025,629]",
+          "pixels": [
+            7481,
+            7332
+          ],
+          "differentPixels": 5127
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,667][1025,758]",
+          "pixels": [
+            7481,
+            10104
+          ],
+          "differentPixels": 6023
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,796][1025,886]",
+          "pixels": [
+            7481,
+            9091
+          ],
+          "differentPixels": 2704
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,925][1025,1015]",
+          "pixels": [
+            7481,
+            8799
+          ],
+          "differentPixels": 2352
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,1053][1025,1144]",
+          "pixels": [
+            7481,
+            7419
+          ],
+          "differentPixels": 2430
+        },
+        {
+          "label": "Café 🌱 Café 🌱",
+          "bounds": "[55,1182][1025,1272]",
+          "pixels": [
+            9548,
+            10676
+          ],
+          "differentPixels": 2153
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,1311][1025,1401]",
+          "pixels": [
+            7178,
+            7178
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,1440][1025,1530]",
+          "pixels": [
+            7992,
+            7992
+          ],
+          "differentPixels": 0
+        }
+      ]
+    }
+  },
+  "shop": {
+    "dex": [
+      2986496,
+      2986844
+    ],
+    "apk": [
+      11133393,
+      11133393
+    ],
+    "entriesChanged": [
+      "classes.dex"
+    ],
+    "start": {
+      "cropDigest": [
+        "6f2b60dd41cb",
+        "54c3ecbdacc0"
+      ],
+      "differentPixels": 13151,
+      "ink": [
+        {
+          "label": "Alder & Spindle",
+          "bounds": "[55,191][1025,262]",
+          "pixels": [
+            6908,
+            9223
+          ],
+          "differentPixels": 4740
+        },
+        {
+          "label": "Collections",
+          "bounds": "[55,306][1025,361]",
+          "pixels": [
+            3021,
+            4153
+          ],
+          "differentPixels": 2453
+        },
+        {
+          "label": "Collections",
+          "bounds": "[55,405][1025,459]",
+          "pixels": [
+            3021,
+            3021
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Your cart is empty",
+          "bounds": "[55,503][1025,558]",
+          "pixels": [
+            4387,
+            5933
+          ],
+          "differentPixels": 3450
+        },
+        {
+          "label": "Your cart is empty",
+          "bounds": "[55,602][1025,657]",
+          "pixels": [
+            4387,
+            4387
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Best sellers",
+          "bounds": "[55,701][1025,756]",
+          "pixels": [
+            3258,
+            4352
+          ],
+          "differentPixels": 2508
+        },
+        {
+          "label": "Best sellers",
+          "bounds": "[55,800][1025,855]",
+          "pixels": [
+            3258,
+            3258
+          ],
+          "differentPixels": 0
+        }
+      ]
+    }
+  },
+  "original": {
+    "dex": [
+      2987944,
+      2988288
+    ],
+    "apk": [
+      11219409,
+      11219409
+    ],
+    "entriesChanged": [
+      "classes.dex"
+    ],
+    "start": {
+      "cropDigest": [
+        "dbc7ebf0ca0d",
+        "8fdbbe5eba4e"
+      ],
+      "differentPixels": 7607,
+      "ink": [
+        {
+          "label": "Observation",
+          "bounds": "[66,202][1014,266]",
+          "pixels": [
+            4408,
+            4408
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Water level",
+          "bounds": "[66,310][1014,375]",
+          "pixels": [
+            4045,
+            4697
+          ],
+          "differentPixels": 1321
+        },
+        {
+          "label": "North bank",
+          "bounds": "[66,419][1014,522]",
+          "pixels": [
+            9593,
+            13412
+          ],
+          "differentPixels": 6286
+        }
+      ]
+    }
+  },
+  "change": {
+    "dex": [
+      2987944,
+      2988288
+    ],
+    "apk": [
+      11264465,
+      11264465
+    ],
+    "entriesChanged": [
+      "classes.dex"
+    ],
+    "start": {
+      "cropDigest": [
+        "f5b7f8f30556",
+        "5e833e7ec73f"
+      ],
+      "differentPixels": 12406,
+      "ink": [
+        {
+          "label": "Observation",
+          "bounds": "[66,202][1014,266]",
+          "pixels": [
+            4408,
+            4408
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank\n\nWater level",
+          "bounds": "[66,310][1014,542]",
+          "pixels": [
+            13638,
+            18109
+          ],
+          "differentPixels": 10860
+        },
+        {
+          "label": "Plain: **level**",
+          "bounds": "[66,586][1014,651]",
+          "pixels": [
+            4755,
+            4755
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Read field notes",
+          "bounds": "[66,695][1014,759]",
+          "pixels": [
+            5936,
+            5936
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "CAFÉ AT DAWN",
+          "bounds": "[66,803][1014,868]",
+          "pixels": [
+            5688,
+            6482
+          ],
+          "differentPixels": 1546
+        }
+      ]
+    },
+    "next": {
+      "cropDigest": [
+        "fb8cb39b0c07",
+        "decbc3787018"
+      ],
+      "differentPixels": 9794,
+      "ink": [
+        {
+          "label": "Observation",
+          "bounds": "[66,202][1014,266]",
+          "pixels": [
+            4408,
+            4408
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "South bank\n\nDepth: 2 m",
+          "bounds": "[66,310][1014,530]",
+          "pixels": [
+            10928,
+            13851
+          ],
+          "differentPixels": 8248
+        },
+        {
+          "label": "Plain: **level**",
+          "bounds": "[66,574][1014,638]",
+          "pixels": [
+            4755,
+            4755
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Read field notes",
+          "bounds": "[66,682][1014,747]",
+          "pixels": [
+            5936,
+            5936
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "CAFÉ AT DAWN",
+          "bounds": "[66,791][1014,855]",
+          "pixels": [
+            5688,
+            6482
+          ],
+          "differentPixels": 1546
+        }
+      ]
+    },
+    "back": {
+      "cropDigest": [
+        "f5b7f8f30556",
+        "5e833e7ec73f"
+      ],
+      "differentPixels": 12406,
+      "ink": [
+        {
+          "label": "Observation",
+          "bounds": "[66,202][1014,266]",
+          "pixels": [
+            4408,
+            4408
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank\n\nWater level",
+          "bounds": "[66,310][1014,542]",
+          "pixels": [
+            13638,
+            18109
+          ],
+          "differentPixels": 10860
+        },
+        {
+          "label": "Plain: **level**",
+          "bounds": "[66,586][1014,651]",
+          "pixels": [
+            4755,
+            4755
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Read field notes",
+          "bounds": "[66,695][1014,759]",
+          "pixels": [
+            5936,
+            5936
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "CAFÉ AT DAWN",
+          "bounds": "[66,803][1014,868]",
+          "pixels": [
+            5688,
+            6482
+          ],
+          "differentPixels": 1546
+        }
+      ]
+    }
+  },
+  "ordinary": {
+    "dex": [
+      2963776,
+      2963776
+    ],
+    "apk": [
+      10416593,
+      10416593
+    ],
+    "entriesChanged": [],
+    "start": {
+      "cropDigest": [
+        "9172c3810132",
+        "9172c3810132"
+      ],
+      "differentPixels": 0,
+      "ink": [
+        {
+          "label": "River survey",
+          "bounds": "[55,191][1025,243]",
+          "pixels": [
+            2748,
+            2748
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,271][1025,362]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,389][1025,480]",
+          "pixels": [
+            10409,
+            10409
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,507][1025,598]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,626][1025,716]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,744][1025,835]",
+          "pixels": [
+            7332,
+            7332
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,862][1025,953]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Café au lait",
+          "bounds": "[55,980][1025,1071]",
+          "pixels": [
+            7325,
+            7325
+          ],
+          "differentPixels": 0
+        }
+      ]
+    },
+    "next": {
+      "cropDigest": [
+        "9172c3810132",
+        "9172c3810132"
+      ],
+      "differentPixels": 0,
+      "ink": [
+        {
+          "label": "River survey",
+          "bounds": "[55,191][1025,243]",
+          "pixels": [
+            2748,
+            2748
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,271][1025,362]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,389][1025,480]",
+          "pixels": [
+            10409,
+            10409
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,507][1025,598]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,626][1025,716]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,744][1025,835]",
+          "pixels": [
+            7332,
+            7332
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,862][1025,953]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Café au lait",
+          "bounds": "[55,980][1025,1071]",
+          "pixels": [
+            7325,
+            7325
+          ],
+          "differentPixels": 0
+        }
+      ]
+    },
+    "back": {
+      "cropDigest": [
+        "9172c3810132",
+        "9172c3810132"
+      ],
+      "differentPixels": 0,
+      "ink": [
+        {
+          "label": "River survey",
+          "bounds": "[55,191][1025,243]",
+          "pixels": [
+            2748,
+            2748
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,271][1025,362]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,389][1025,480]",
+          "pixels": [
+            10409,
+            10409
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,507][1025,598]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,626][1025,716]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,744][1025,835]",
+          "pixels": [
+            7332,
+            7332
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "North bank",
+          "bounds": "[55,862][1025,953]",
+          "pixels": [
+            7481,
+            7481
+          ],
+          "differentPixels": 0
+        },
+        {
+          "label": "Café au lait",
+          "bounds": "[55,980][1025,1071]",
+          "pixels": [
+            7325,
+            7325
+          ],
+          "differentPixels": 0
+        }
+      ]
+    }
+  },
+  "survey": {
+    "dex": [
+      3014780,
+      3015124
+    ],
+    "apk": [
+      12591569,
+      12591569
+    ],
+    "entriesChanged": [
+      "classes.dex"
+    ],
+    "start": {
+      "cropDigest": [
+        "e61715222c6b",
+        "349e95cdbc7e"
+      ],
+      "differentPixels": 187823
+    },
+    "end": {
+      "cropDigest": [
+        "a78e40853380",
+        "72af5e4839d5"
+      ],
+      "differentPixels": 159332
+    },
+    "last": {
+      "cropDigest": [
+        "a78e40853380",
+        "72af5e4839d5"
+      ],
+      "differentPixels": 159332
+    }
+  },
+  "weights-arm": {
+    "dex": [
+      2987944,
+      2988288
+    ],
+    "apk": [
+      10113492,
+      10113492
+    ],
+    "entriesChanged": [
+      "classes.dex"
+    ]
+  }
+}

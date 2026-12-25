@@ -1,0 +1,10 @@
+component Sample:
+  view:
+    column padding=20 gap=16:
+      text "Alder & Spindle" font-size=22 font-weight=700 letter-spacing=-0.4
+      text "Collections" role="heading" aria-level=2 font-size=17 font-weight=700
+      text "Collections" font-size=17
+      text "Your cart is empty" font-size=17 font-weight=700 text-wrap="balance"
+      text "Your cart is empty" font-size=17
+      text "Best sellers" role="heading" aria-level=2 font-size=17 font-weight=700
+      text "Best sellers" font-size=17

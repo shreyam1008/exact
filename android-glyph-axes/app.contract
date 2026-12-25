@@ -1,0 +1,15 @@
+component Sample:
+  state other = false
+  action change:
+    other = !other
+  view:
+    column padding=20 gap=10:
+      text "River survey" overflow-wrap="anywhere" font-size=16
+      text "North bank" font-size=28
+      text "North bank" font-size=28 font-weight=700
+      text "**North bank**" font-size=28 markup="markdown"
+      text (other ? "North **bank**" : "**North** bank") font-size=28 markup="markdown"
+      text "North bank" font-size=28 font-style="italic"
+      text "*North bank*" font-size=28 markup="markdown"
+      text (other ? "Café **au lait**" : "**Café** au lait") markup="markdown" font-size=28
+      button "Move emphasis" press=change

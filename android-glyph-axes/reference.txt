@@ -1,0 +1,42 @@
+Android/sdk_phone64_x86_64/emu64x:15/AE3A.240806.019/12368160:userdebug/test-keys SDK=35 locale=en_US
+text	px	style	glyphs	measure	advance	refInk/width	baseInk/width	axisInk/width	baseDiff	axisDiff	refVsRegular	baseVsRegular	axisVsRegular
+North bank	77	400u	10	380.00	379.88	7481/374	7481/374	7481/374	0	0	0	0	0
+North bank	77	700u	10	383.00	382.88	10409/380	7481/375	10409/380	5056	0	5290	3068	5290
+North bank	77	400i	10	369.00	368.88	7332/369	7481/364	7332/369	5133	0	8813	8023	8813
+North bank	77	700i	10	374.00	373.88	10104/377	7481/367	10104/377	6023	0	8158	6454	8158
+level	55	400u	5	111.00	110.30	1747/103	1747/103	1747/103	0	0	0	0	0
+level	55	700u	5	118.00	117.30	2399/111	1747/108	2399/111	1321	0	2221	1706	2221
+level	55	400i	5	108.00	107.30	1699/107	1747/100	1699/107	1208	0	1442	889	1442
+level	55	700i	5	113.00	112.30	2317/114	1747/104	2317/114	1457	0	1547	877	1547
+Café au lait	77	400u	12	387.00	386.10	7325/380	7325/380	7325/380	0	0	0	0	0
+Café au lait	77	700u	12	390.00	389.10	9955/385	7325/382	9955/385	4780	0	4911	1931	4911
+Café au lait	77	400i	12	377.00	376.10	7127/373	7325/371	7127/373	4748	0	7757	6815	7757
+Café au lait	77	700i	12	381.00	380.10	9728/379	7325/374	9728/379	5787	0	8095	6699	8095
+A水B	77	400u	3	175.00	175.00	3825/170	3825/170	3825/170	0	0	0	0	0
+A水B	77	700u	3	178.00	178.00	5467/175	3825/172	5467/175	2774	0	2817	1795	2817
+A水B	77	400i	3	173.00	173.00	3764/174	3825/169	3787/174	3373	1977	3275	1283	2233
+A水B	77	700i	3	175.00	175.00	5339/178	3825/170	5357/178	3848	2153	3848	0	2963
+A😀B	77	400u	3	194.00	194.00	7359/189	7359/189	7359/189	0	0	0	0	0
+A😀B	77	700u	3	197.00	197.00	8255/194	7359/191	8255/194	1482	0	5417	4570	5417
+A😀B	77	400i	3	192.00	191.87	7317/193	7359/188	7321/193	5961	4565	5946	3979	4929
+A😀B	77	700i	3	194.00	193.87	8141/197	7359/189	8145/197	6236	4565	6236	0	1671
+AकB	77	400u	3	157.00	157.00	3540/152	3540/152	3540/152	0	0	0	0	0
+AकB	77	700u	3	164.00	164.00	5072/161	3540/158	5072/161	2646	0	3560	2097	3560
+AकB	77	400i	3	155.00	154.67	3512/156	3540/151	3502/156	2568	1215	2459	964	1914
+AकB	77	700i	3	162.00	161.37	4942/164	3540/156	4962/164	3404	1158	3643	1023	3148
+400u /system/fonts/Roboto-Regular.ttf#0 ['wdth' 100.0] -> ['wdth' 100.0,'wght' 400.0,'ital' 0.0] fakeBold=false fakeItalic=false
+700u /system/fonts/Roboto-Regular.ttf#0 ['wdth' 100.0] -> ['wdth' 100.0,'wght' 700.0,'ital' 0.0] fakeBold=false fakeItalic=false
+400i /system/fonts/Roboto-Regular.ttf#0 ['wdth' 100.0] -> ['wdth' 100.0,'wght' 400.0,'ital' 1.0] fakeBold=false fakeItalic=false
+700i /system/fonts/Roboto-Regular.ttf#0 ['wdth' 100.0] -> ['wdth' 100.0,'wght' 700.0,'ital' 1.0] fakeBold=false fakeItalic=false
+400u /system/fonts/NotoSansCJK-Regular.ttc#2 ['wght' 400.0] -> ['wght' 400.0] fakeBold=false fakeItalic=false
+700u /system/fonts/NotoSansCJK-Regular.ttc#2 ['wght' 400.0] -> ['wght' 700.0] fakeBold=false fakeItalic=false
+400i /system/fonts/NotoSansCJK-Regular.ttc#2 ['wght' 400.0] -> ['wght' 400.0] fakeBold=false fakeItalic=true
+700i /system/fonts/NotoSansCJK-Regular.ttc#2 ['wght' 400.0] -> ['wght' 700.0] fakeBold=false fakeItalic=true
+400u /system/fonts/NotoColorEmoji.ttf#0 [] -> [] fakeBold=false fakeItalic=false
+700u /system/fonts/NotoColorEmoji.ttf#0 [] -> [] fakeBold=true fakeItalic=false
+400i /system/fonts/NotoColorEmoji.ttf#0 [] -> [] fakeBold=false fakeItalic=true
+700i /system/fonts/NotoColorEmoji.ttf#0 [] -> [] fakeBold=true fakeItalic=true
+400u /system/fonts/NotoSansDevanagari-VF.ttf#0 [] -> ['wght' 400.0] fakeBold=false fakeItalic=false
+700u /system/fonts/NotoSansDevanagari-VF.ttf#0 [] -> ['wght' 700.0] fakeBold=false fakeItalic=false
+400i /system/fonts/NotoSansDevanagari-VF.ttf#0 [] -> ['wght' 400.0] fakeBold=false fakeItalic=true
+700i /system/fonts/NotoSansDevanagari-VF.ttf#0 [] -> ['wght' 700.0] fakeBold=false fakeItalic=true

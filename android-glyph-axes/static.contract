@@ -1,0 +1,14 @@
+component Sample:
+  view:
+    column padding=20 gap=14:
+      text "River survey" overflow-wrap="anywhere" font-size=16
+      text "North bank" font-size=28
+      text "North bank" font-size=28 font-weight=700
+      text "North bank" font-size=28 font-style="italic"
+      text "North bank" font-size=28 font-weight=700 font-style="italic"
+      text "**North** bank" markup="markdown" font-size=28
+      text "North **bank**" markup="markdown" font-size=28
+      text "North *bank*" markup="markdown" font-size=28
+      text "Café 🌱 **Café** 🌱" markup="markdown" font-size=28
+      text "North bank" font-family="monospace" font-size=28
+      text "North bank" font-family="serif" font-size=28
