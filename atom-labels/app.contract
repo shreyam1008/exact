@@ -1,0 +1,12 @@
+atom cite link="cite:"
+component References:
+  state draft = ""
+  state edits = 0
+  action write(value: string):
+    draft = value
+    edits = edits + 1
+  view:
+    column height="100%":
+      text "Reading notes"
+      textarea value=draft input=write markup="markdown" atoms="cite" atomFaces=[] aria-label="Draft" spellcheck=false flex=1
+      text `${edits}: ${draft.length}` testId="status"
