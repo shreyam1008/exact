@@ -1,0 +1,953 @@
+{
+  "chromium": {
+    "version": "159.0.8154.112",
+    "warm": 2,
+    "count": 8,
+    "load1": [
+      5.74,
+      13.82
+    ],
+    "cases": {
+      "notes:256:start": {
+        "pairs": 6,
+        "callbackMs": [
+          21.15,
+          0.4
+        ],
+        "twoFramesMs": [
+          29.3,
+          16.2
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            21.45,
+            20.9,
+            20.1,
+            22,
+            21.4,
+            20.05
+          ],
+          [
+            0.4,
+            0.4,
+            0.35,
+            0.4,
+            0.4,
+            0.3
+          ]
+        ]
+      },
+      "field:256:start": {
+        "pairs": 6,
+        "callbackMs": [
+          21.05,
+          0.325
+        ],
+        "twoFramesMs": [
+          30.925,
+          16.275
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            20.25,
+            24.4,
+            21.3,
+            21.35,
+            20.8,
+            20.15
+          ],
+          [
+            0.35,
+            0.35,
+            0.3,
+            0.4,
+            0.3,
+            0.3
+          ]
+        ]
+      },
+      "reader:256:start:survey": {
+        "pairs": 6,
+        "callbackMs": [
+          27.675,
+          0.4
+        ],
+        "twoFramesMs": [
+          35.6,
+          15.725
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            27,
+            28.15,
+            27.3,
+            32.7,
+            28.05,
+            26.25
+          ],
+          [
+            0.4,
+            0.4,
+            0.35,
+            0.6,
+            0.4,
+            0.4
+          ]
+        ]
+      },
+      "notes:256:middle": {
+        "pairs": 6,
+        "callbackMs": [
+          18.95,
+          9.25
+        ],
+        "twoFramesMs": [
+          27.575,
+          17.85
+        ],
+        "units": [
+          262145,
+          131164
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            18.5,
+            19.95,
+            20.45,
+            18.7,
+            19.2,
+            18.45
+          ],
+          [
+            8.75,
+            9.5,
+            9.9,
+            10,
+            9,
+            8.9
+          ]
+        ]
+      },
+      "notes:256:end": {
+        "pairs": 6,
+        "callbackMs": [
+          17.6,
+          17.725
+        ],
+        "twoFramesMs": [
+          25.05,
+          25.55
+        ],
+        "units": [
+          262145,
+          262145
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            17.3,
+            18.3,
+            18.2,
+            16.9,
+            17.3,
+            17.9
+          ],
+          [
+            18.05,
+            18.45,
+            18.5,
+            17.3,
+            17.35,
+            17.4
+          ]
+        ]
+      },
+      "field:48:start:single": {
+        "pairs": 6,
+        "callbackMs": [
+          4.225,
+          4.35
+        ],
+        "twoFramesMs": [
+          16.6,
+          16.65
+        ],
+        "units": [
+          49153,
+          49153
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            4.1,
+            4.3,
+            4.65,
+            4.2,
+            4.2,
+            4.25
+          ],
+          [
+            4.1,
+            4.45,
+            4.55,
+            4.1,
+            4.25,
+            4.5
+          ]
+        ]
+      },
+      "field:4:start": {
+        "pairs": 6,
+        "callbackMs": [
+          0.7,
+          0.4
+        ],
+        "twoFramesMs": [
+          16.675,
+          16.775
+        ],
+        "units": [
+          4097,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            0.65,
+            0.85,
+            0.8,
+            0.7,
+            0.7,
+            0.7
+          ],
+          [
+            0.3,
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.4
+          ]
+        ]
+      },
+      "notes:1024:start": {
+        "pairs": 6,
+        "callbackMs": [
+          92.8,
+          0.4
+        ],
+        "twoFramesMs": [
+          124.025,
+          24.325
+        ],
+        "units": [
+          1048577,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            92.6,
+            99.65,
+            93.05,
+            89.15,
+            88.75,
+            93
+          ],
+          [
+            0.4,
+            0.4,
+            0.35,
+            0.35,
+            0.4,
+            0.4
+          ]
+        ]
+      },
+      "field:48:start": {
+        "pairs": 6,
+        "callbackMs": [
+          4.275,
+          0.375
+        ],
+        "twoFramesMs": [
+          16.6,
+          16.9
+        ],
+        "units": [
+          49153,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            4.1,
+            4.3,
+            4.25,
+            5.5,
+            4.2,
+            4.3
+          ],
+          [
+            0.3,
+            0.45,
+            0.35,
+            0.4,
+            0.3,
+            0.4
+          ]
+        ]
+      }
+    }
+  },
+  "firefox": {
+    "version": "159.0",
+    "warm": 2,
+    "count": 8,
+    "load1": [
+      5.74,
+      14.39
+    ],
+    "cases": {
+      "notes:256:start": {
+        "pairs": 6,
+        "callbackMs": [
+          36,
+          1
+        ],
+        "twoFramesMs": [
+          50,
+          9.75
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            33,
+            37,
+            45.5,
+            35,
+            45.5,
+            34.5
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      "field:256:start": {
+        "pairs": 6,
+        "callbackMs": [
+          33,
+          1
+        ],
+        "twoFramesMs": [
+          42.75,
+          13.75
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            33,
+            33,
+            33,
+            32.5,
+            33,
+            48.5
+          ],
+          [
+            0.5,
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        ]
+      },
+      "reader:256:start:survey": {
+        "pairs": 6,
+        "callbackMs": [
+          31.5,
+          1
+        ],
+        "twoFramesMs": [
+          41.25,
+          14.25
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            31,
+            31.5,
+            46.5,
+            30.5,
+            31.5,
+            45.5
+          ],
+          [
+            1,
+            0.5,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      },
+      "notes:256:middle": {
+        "pairs": 6,
+        "callbackMs": [
+          30.5,
+          12.25
+        ],
+        "twoFramesMs": [
+          39,
+          23
+        ],
+        "units": [
+          262145,
+          131164
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            27,
+            27,
+            37,
+            27,
+            34,
+            37
+          ],
+          [
+            10,
+            14.5,
+            12,
+            10,
+            13,
+            12.5
+          ]
+        ]
+      },
+      "notes:256:end": {
+        "pairs": 6,
+        "callbackMs": [
+          20.5,
+          20.25
+        ],
+        "twoFramesMs": [
+          31,
+          31.25
+        ],
+        "units": [
+          262145,
+          262145
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            20,
+            21,
+            20,
+            21,
+            20,
+            25.5
+          ],
+          [
+            25,
+            20.5,
+            20,
+            20,
+            20,
+            25
+          ]
+        ]
+      },
+      "field:48:start:single": {
+        "pairs": 6,
+        "callbackMs": [
+          6,
+          6
+        ],
+        "twoFramesMs": [
+          9.75,
+          9.25
+        ],
+        "units": [
+          49153,
+          49153
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            6,
+            6.5,
+            5,
+            6,
+            6.5,
+            6
+          ],
+          [
+            6,
+            6,
+            6,
+            6,
+            5.5,
+            6
+          ]
+        ]
+      },
+      "field:4:start": {
+        "pairs": 6,
+        "callbackMs": [
+          1,
+          0.75
+        ],
+        "twoFramesMs": [
+          9,
+          8.25
+        ],
+        "units": [
+          4097,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          [
+            1,
+            0.5,
+            1,
+            0.5,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "notes:1024:start": {
+        "pairs": 6,
+        "callbackMs": [
+          139,
+          0.75
+        ],
+        "twoFramesMs": [
+          180.25,
+          33.5
+        ],
+        "units": [
+          1048577,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            137.5,
+            140.5,
+            186.5,
+            133,
+            134,
+            191.5
+          ],
+          [
+            1,
+            0.5,
+            1,
+            0,
+            1,
+            0.5
+          ]
+        ]
+      },
+      "field:48:start": {
+        "pairs": 6,
+        "callbackMs": [
+          10,
+          1
+        ],
+        "twoFramesMs": [
+          15,
+          8
+        ],
+        "units": [
+          49153,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            11,
+            10,
+            10,
+            10,
+            9,
+            10
+          ],
+          [
+            0.5,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "webkit": {
+    "version": "27.2",
+    "warm": 2,
+    "count": 8,
+    "load1": [
+      5.74,
+      13.82
+    ],
+    "cases": {
+      "notes:256:start": {
+        "pairs": 6,
+        "callbackMs": [
+          42.5,
+          1
+        ],
+        "twoFramesMs": [
+          48.75,
+          6
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            43,
+            42,
+            42,
+            44,
+            43,
+            41
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      "field:256:start": {
+        "pairs": 6,
+        "callbackMs": [
+          42,
+          1
+        ],
+        "twoFramesMs": [
+          49,
+          8
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            42,
+            44,
+            42,
+            45.5,
+            41,
+            41
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      "reader:256:start:survey": {
+        "pairs": 6,
+        "callbackMs": [
+          42.25,
+          1
+        ],
+        "twoFramesMs": [
+          45.75,
+          5.25
+        ],
+        "units": [
+          262145,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            42.5,
+            43,
+            42,
+            42.5,
+            41.5,
+            41
+          ],
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      "notes:256:middle": {
+        "pairs": 6,
+        "callbackMs": [
+          38.25,
+          17.5
+        ],
+        "twoFramesMs": [
+          44,
+          23.25
+        ],
+        "units": [
+          262145,
+          131164
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            38,
+            40,
+            41.5,
+            37.5,
+            38.5,
+            37.5
+          ],
+          [
+            17,
+            18,
+            18,
+            17.5,
+            17.5,
+            17
+          ]
+        ]
+      },
+      "notes:256:end": {
+        "pairs": 6,
+        "callbackMs": [
+          34.75,
+          34
+        ],
+        "twoFramesMs": [
+          42,
+          40
+        ],
+        "units": [
+          262145,
+          262145
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            35.5,
+            36,
+            36,
+            34,
+            34,
+            34
+          ],
+          [
+            34,
+            36,
+            39,
+            34,
+            33,
+            34
+          ]
+        ]
+      },
+      "field:48:start:single": {
+        "pairs": 6,
+        "callbackMs": [
+          7.25,
+          7.25
+        ],
+        "twoFramesMs": [
+          13.75,
+          13.25
+        ],
+        "units": [
+          49153,
+          49153
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            7,
+            9,
+            8,
+            7,
+            6.5,
+            7.5
+          ],
+          [
+            7,
+            8,
+            8,
+            6,
+            6,
+            7.5
+          ]
+        ]
+      },
+      "field:4:start": {
+        "pairs": 6,
+        "callbackMs": [
+          1,
+          1
+        ],
+        "twoFramesMs": [
+          14,
+          14
+        ],
+        "units": [
+          4097,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0.5,
+            1,
+            1
+          ]
+        ]
+      },
+      "notes:1024:start": {
+        "pairs": 6,
+        "callbackMs": [
+          168.5,
+          1
+        ],
+        "twoFramesMs": [
+          175.75,
+          6
+        ],
+        "units": [
+          1048577,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            166,
+            182,
+            168,
+            170.5,
+            165,
+            169
+          ],
+          [
+            1,
+            1,
+            0.5,
+            1,
+            1,
+            1
+          ]
+        ]
+      },
+      "field:48:start": {
+        "pairs": 6,
+        "callbackMs": [
+          8,
+          1
+        ],
+        "twoFramesMs": [
+          14.5,
+          13
+        ],
+        "units": [
+          49153,
+          26
+        ],
+        "maxScrollDelta": 0,
+        "samplesMs": [
+          [
+            8,
+            8,
+            8,
+            9,
+            8,
+            8.5
+          ],
+          [
+            1,
+            0.5,
+            1,
+            1,
+            0,
+            1
+          ]
+        ]
+      }
+    }
+  }
+}
