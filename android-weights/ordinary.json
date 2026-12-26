@@ -1,0 +1,54 @@
+[
+  {
+    "text": "Morning departures",
+    "bounds": "[55,191][1025,257]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,274][1025,378]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,395][1025,499]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,516][1025,620]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,637][1025,741]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,758][1025,862]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,879][1025,983]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,1000][1025,1104]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,1121][1025,1225]"
+  },
+  {
+    "text": "North pier",
+    "bounds": "[55,1242][1025,1346]"
+  },
+  {
+    "text": "Next stop: the riverside market",
+    "bounds": "[55,1363][715,1517]"
+  },
+  {
+    "text": "Next stop: the riverside market",
+    "bounds": "[55,1533][715,1687]"
+  },
+  {
+    "text": "Switch time",
+    "bounds": "[55,1704][1025,1797]"
+  }
+]

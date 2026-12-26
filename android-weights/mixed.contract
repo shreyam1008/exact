@@ -1,0 +1,19 @@
+component Connections:
+  view:
+    column padding=20 gap=10 background-color="light-dark(#ffffff, #121212)" color="light-dark(#121212, #ffffff)":
+      text "Connections" font-size=22 text-wrap="balance" font-weight=700
+      text "Café 🌱 **Café** 🌱" font-size=23 markup="markdown"
+      text "Route 📍 east. Seeds 🌱 ready." font-size=22
+      text "川 · מים · ماء · नदी" font-size=24
+      text "Italic serif " font-size=23 font-family="serif" font-style="italic"
+      text "Market street to the north pier" font-family="serif" font-style="italic" width=210 font-size=20
+      text "09:20 → 10:35 Central Station" font-family="monospace" width=175 font-size=20
+      text "Alder & Spindle" font-size=22 font-weight=700 letter-spacing=-0.4
+      text "Later departures" font-size=22 font-weight=500
+      text "Station A • 08:15" font-size=22 font-weight=800
+      text "Station B • 08:30" font-size=22 font-weight=900
+      text font-size=22:
+        text "Route " font-weight=200
+        text "14" font-weight=600
+        text " → " font-weight=400
+        text "East" font-weight=300 font-style="italic"

@@ -1,0 +1,19 @@
+component Weights:
+  state next = false
+  action change:
+    next = !next
+  view:
+    column padding=20 gap=6 background-color="light-dark(#ffffff, #121212)" color="light-dark(#121212, #ffffff)":
+      text (next ? "Evening departures" : "Morning departures") font-size=20
+      text "North pier" font-size=32 font-weight=100
+      text "North pier" font-size=32 font-weight=200
+      text "North pier" font-size=32 font-weight=300
+      text "North pier" font-size=32 font-weight=400
+      text "North pier" font-size=32 font-weight=500
+      text "North pier" font-size=32 font-weight=600
+      text "North pier" font-size=32 font-weight=700
+      text "North pier" font-size=32 font-weight=800
+      text "North pier" font-size=32 font-weight=900
+      text "Next stop: the riverside market" width=240 font-size=24 font-weight=(next ? 600 : 200)
+      text "Next stop: the riverside market" width=240 font-size=24 font-weight=(next ? 200 : 600)
+      button "Switch time" press=change

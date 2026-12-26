@@ -1,0 +1,82 @@
+[
+  {
+    "case": "weights",
+    "planBytes": 2018,
+    "sameDex": true,
+    "nativeBytes": [
+      7992224,
+      7993464
+    ],
+    "sameNative": false
+  },
+  {
+    "case": "italic",
+    "planBytes": 2178,
+    "sameDex": true,
+    "nativeBytes": [
+      8031640,
+      8032880
+    ],
+    "sameNative": false
+  },
+  {
+    "case": "store",
+    "planBytes": 1341,
+    "sameDex": true,
+    "nativeBytes": [
+      7468808,
+      7469392
+    ],
+    "sameNative": false
+  },
+  {
+    "case": "mixed",
+    "planBytes": 2225,
+    "sameDex": true,
+    "nativeBytes": [
+      8073248,
+      8074632
+    ],
+    "sameNative": false
+  },
+  {
+    "case": "reader",
+    "planBytes": 10170,
+    "sameDex": true,
+    "nativeBytes": [
+      9076000,
+      9076648
+    ],
+    "sameNative": false
+  },
+  {
+    "case": "tier",
+    "planBytes": 9371,
+    "sameDex": true,
+    "nativeBytes": [
+      7884296,
+      7885888
+    ],
+    "sameNative": false
+  },
+  {
+    "case": "normal",
+    "planBytes": 1988,
+    "sameDex": true,
+    "nativeBytes": [
+      7046904,
+      7046904
+    ],
+    "sameNative": true
+  },
+  {
+    "case": "weights-arm",
+    "planBytes": 2018,
+    "sameDex": true,
+    "nativeBytes": [
+      6536112,
+      6537344
+    ],
+    "sameNative": false
+  }
+]

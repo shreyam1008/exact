@@ -1,0 +1,11 @@
+component Store:
+  view:
+    column padding=20 gap=12 background-color="light-dark(#ffffff, #121212)" color="light-dark(#1C1B19, #ffffff)":
+      text "FEATURED COLLECTION" font-size=12 font-weight=600 letter-spacing=0.6
+      text "Home office" font-size=20 font-weight=700 text-wrap="balance"
+      text "Couldn’t load products" font-size=15 font-weight=600 text-wrap="balance"
+      text "Retry" font-size=15 font-weight=600
+      text "Load more" font-size=15 font-weight=600
+      text "Your cart is empty" font-size=17 font-weight=700 text-wrap="balance"
+      text "Start shopping" font-size=16 font-weight=600
+      text "Check out" font-size=16 font-weight=600
