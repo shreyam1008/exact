@@ -1,0 +1,9 @@
+{"engine":"chromium","version":"159.0.8154.112","step":0,"sizes":["18px","18px","18px","18px","13.3333px"]}
+{"engine":"chromium","version":"159.0.8154.112","step":1,"sizes":["32px","32px","32px","32px","13.3333px"]}
+{"engine":"chromium","version":"159.0.8154.112","step":2,"sizes":["18px","18px","18px","18px","13.3333px"]}
+{"engine":"firefox","version":"159.0","step":0,"sizes":["18px","18px","18px","18px","16px"]}
+{"engine":"firefox","version":"159.0","step":1,"sizes":["32px","32px","32px","32px","16px"]}
+{"engine":"firefox","version":"159.0","step":2,"sizes":["18px","18px","18px","18px","16px"]}
+{"engine":"webkit","version":"27.2","step":0,"sizes":["18px","18px","18px","18px","16px"]}
+{"engine":"webkit","version":"27.2","step":1,"sizes":["32px","32px","32px","32px","16px"]}
+{"engine":"webkit","version":"27.2","step":2,"sizes":["18px","18px","18px","18px","16px"]}

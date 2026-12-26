@@ -1,0 +1,16 @@
+component Log:
+  state large = false
+  state note = "North pier"
+  derive size = large ? 32 : 18
+  action zoom:
+    large = !large
+  action edit(value: string):
+    note = value
+  view:
+    column padding=16 gap=12 background-color="light-dark(#ffffff, #242424)":
+      button (large ? "Use 18 px" : "Use 32 px") press=zoom height=48 testId="zoom"
+      text note font-size=size height=56 testId="label"
+      input value=note input=edit aria-label="Title" font-size=size height=64 testId="title"
+      textarea value=note input=edit aria-label="Body" font-size=size height=80 testId="body"
+      textarea placeholder="North pier" aria-label="Hint" font-size=size height=80 testId="hint"
+      textarea value="North pier" readonly=true aria-label="Default" height=64 testId="control"
