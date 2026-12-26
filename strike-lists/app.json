@@ -1,0 +1,6 @@
+{
+  "name": "Field log",
+  "app": { "id": "dev.example.fieldlog", "name": "Field log" },
+  "lang": "en",
+  "web_live_markdown": true
+}
