@@ -1,0 +1,13 @@
+component Survey:
+  state draft = ""
+  state reading = false
+  action toggle:
+    reading = !reading
+  view:
+    column height="100%":
+      button "Switch" press=toggle testId="mode" height=48
+      if reading:
+        scroll flex=1 min-height=0 padding=20:
+          text draft white-space="pre-wrap" flex-shrink=0 testId="reader"
+      else:
+        textarea bind=draft aria-label="Draft" flex=1 testId="editor"
