@@ -1,0 +1,6 @@
+{
+  "name": "Pier log",
+  "app": { "id": "dev.example.pierlog", "name": "Pier log" },
+  "lang": "en",
+  "host": { "android": {} }
+}

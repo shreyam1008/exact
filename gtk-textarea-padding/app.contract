@@ -1,0 +1,17 @@
+component Log:
+  state wide = false
+  state note = "North pier"
+  action toggle:
+    wide = !wide
+  view:
+    column padding=12 gap=8:
+      button (wide ? "Narrow" : "Wide") press=toggle height=48 testId="toggle"
+      row padding-left=(wide ? 48 : 12) height=48 align-items="center":
+        text note font-size=20
+      textarea bind=note aria-label="Note" testId="note" height=96 font-size=20
+        box-sizing="border-box"
+        padding-left=(wide ? 48 : 12) padding-top=(wide ? 24 : 8) padding-right=16 padding-bottom=10
+      textarea placeholder="North pier" aria-label="Hint" testId="hint" height=96 font-size=20
+        box-sizing="border-box"
+        padding-left=(wide ? 48 : 12) padding-top=(wide ? 24 : 8) padding-right=16 padding-bottom=10
+      textarea value="North pier" readonly=true aria-label="Default" testId="control" height=80 font-size=20
