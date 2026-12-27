@@ -1,0 +1,5 @@
+{
+  "name": "Field journal",
+  "app": { "id": "dev.example.journal", "name": "Field journal" },
+  "lang": "en"
+}

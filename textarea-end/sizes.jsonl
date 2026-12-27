@@ -1,0 +1,6 @@
+{"app":"hello","changed":[],"base":{"html":[286,118],"inline":[0,1]},"fix":{"html":[286,118],"inline":[0,1]}}
+{"app":"input","changed":[],"base":{"html":[4463,1485],"inline":[3603,1221]},"fix":{"html":[4463,1485],"inline":[3603,1221]}}
+{"app":"locked","changed":[],"base":{"html":[5930,2088],"inline":[4943,1781]},"fix":{"html":[5930,2088],"inline":[4943,1781]}}
+{"app":"field","changed":["/field/index.html"],"base":{"html":[12145,4004],"inline":[11150,3680]},"fix":{"html":[12401,4071],"inline":[11406,3756]}}
+{"app":"plain","changed":["/plain/index.html"],"base":{"html":[12147,4001],"inline":[11150,3680]},"fix":{"html":[12403,4074],"inline":[11406,3756]}}
+{"app":"notes","changed":["/notes/index.html"],"base":{"html":[339167,115414],"inline":[337367,114955]},"fix":{"html":[339423,115472],"inline":[337623,114921]}}

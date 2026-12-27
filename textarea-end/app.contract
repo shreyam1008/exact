@@ -1,0 +1,10 @@
+component Log:
+  state draft = ""
+  action edit(value: string):
+    draft = value
+  view:
+    column height="100%":
+      text "Field journal" padding="12px 20px" font-size=20 font-weight=600
+      textarea value=draft input=edit aria-label="Log" flex=1 min-height=0 padding=20 border-width=0
+        font-family="system-ui" font-size=17 line-height=1.55
+      text `${draft.length} ${draft.length == 1 ? "character" : "characters"}` padding="12px 20px" font-size=14
