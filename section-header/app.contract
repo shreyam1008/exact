@@ -1,0 +1,10 @@
+component App:
+  state name = ""
+  view:
+    list listStyle="inset-grouped":
+      section:
+        header:
+          if name != "":
+            text "Deck details"
+        row:
+          input bind=name aria-label="Deck name"

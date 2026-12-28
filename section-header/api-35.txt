@@ -1,0 +1,30 @@
+deck empty  false [88,279][589,331] False
+deck focus  true [88,279][589,331] False
+deck first a true [88,302][589,354] True
+deck second ab true [88,302][589,354] True
+deck clear  true [88,279][589,331] False
+deck again new true [88,302][589,354] True
+deck delete  true [88,279][589,331] False
+deck undo new true [88,302][589,354] True
+duplicate empty  false [88,278][589,330] False
+duplicate focus  true [88,278][589,330] False
+duplicate first a false [88,302][589,354] True
+duplicate second a false [88,302][589,354] True
+duplicate clear a false [88,302][589,354] True
+duplicate again a false [88,302][589,354] True
+duplicate delete a false [88,302][589,354] True
+duplicate undo a false [88,302][589,354] True
+deck empty  false [88,279][589,331] False
+deck focus  true [88,279][589,331] False
+deck 0-a A true [88,302][589,354] True
+deck 0-ab Ab true [88,302][589,354] True
+deck 0-back A true [88,302][589,354] True
+deck 0-clear  true [88,279][589,331] False
+deck 1-a A true [88,302][589,354] True
+deck 1-ab Ab true [88,302][589,354] True
+deck 1-back A true [88,302][589,354] True
+deck 1-clear  true [88,279][589,331] False
+deck 2-a A true [88,302][589,354] True
+deck 2-ab Ab true [88,302][589,354] True
+deck 2-back A true [88,302][589,354] True
+deck 2-clear  true [88,279][589,331] False

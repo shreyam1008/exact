@@ -1,0 +1,6 @@
+{
+  "name": "Deck",
+  "app": {"id": "dev.example.deck", "name": "Deck"},
+  "lang": "en",
+  "host": {"android": {}}
+}

@@ -1,0 +1,12 @@
+running 2 tests
+test deck_keeps_the_field_while_text_is_marked ... value="にほ" marked=true top=56 bare=34
+value="にほん" marked=true top=56 bare=34
+value="日本" marked=false top=56 bare=34
+value="" marked=false top=34 bare=34
+value="🌱" marked=false top=56 bare=34
+value="🌱表" marked=false top=56 bare=34
+value="" marked=false top=34 bare=34
+ok
+test deck_with_two_sections_replaces_the_field ... ok
+
+test result: ok. 2 passed; 0 failed; 0 ignored; 0 measured; 21 filtered out; finished in 0.03s
